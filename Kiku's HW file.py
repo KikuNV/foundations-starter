@@ -16,7 +16,7 @@ x, y, z = symbols('x y z')
 def theProblem():
 #     x=sp.pi/2
 #     #insert y in the line below
-     vector_y = N.i + sp.sin(x)*N.j
+     vector_y = 0*N.i + sp.sin(x)*N.j
 #     
 #     f = (sp.E)*N.i
 #     print(f)
